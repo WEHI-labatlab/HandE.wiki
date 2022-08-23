@@ -7,7 +7,4 @@ The aim of this project is to assist MIBI operators with field of view (FoV) sel
 ## Method
 The HandE GUI expects the annotations made on the reference image to be in **yellow**. This is because the HandE GUI does not use sophisticated object detection, but rather a simple colour threshold to find where the annotations are. There has been talks about making this more robust, eg. being able to import ImageJ annotations, importing coordinates of annotations etc. however, the tool has worked as expected so far and we haven't felt the need to improve this as of now. 
 
-### Creating the reference image
-To create the reference image, we need a pathologist to make annotations of interesting areas. This can be done on CaseCenter, QuPath, ImageJ, etc. any image viewing software as long as the annotations made are in **yellow**. 
 
-![Screen Shot 2022-08-23 at 4 50 41 pm](https://user-images.githubusercontent.com/70961284/186090437-9d4bcbf9-f46b-4495-9ece-809dab356a0b.png) 
