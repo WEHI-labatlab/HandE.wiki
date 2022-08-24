@@ -7,4 +7,6 @@ The aim of this project is to assist MIBI operators with field of view (FoV) sel
 ## Method
 The HandE GUI expects the annotations made on the reference image to be in **yellow**. This is because the HandE GUI does not use sophisticated object detection, but rather a simple colour threshold to find where the annotations are. There has been talks about making this more robust, eg. being able to import ImageJ annotations, importing coordinates of annotations etc. however, the tool has worked as expected so far and we haven't felt the need to improve this as of now. 
 
-
+| [[/images/flow_of_gui.png]] |
+|:--:|
+| <b>Graphic of what is being achieved</b>|
