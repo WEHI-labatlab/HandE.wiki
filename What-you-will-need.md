@@ -19,6 +19,13 @@ When you load the slide onto the MIBIscope, on MIBIcontrol, you are able to down
 ## Optical coordinates and SED coordinates
 These values must be obtained from the MIBIcontrol when you have loaded your slide. 
 
+## MIBI tracker `dat` file
+The user also needs a file which contains the login and password, as well as the MIBI-tracker backend url. The file should end in `.dat`. There is an example file [example_MIBItracker_login.dat](https://github.com/WEHI-labatlab/HandE/blob/main/example_MIBItracker_login.dat)
+| [[/images/dat_file_image.png]] |
+|:--:|
+| <b>Example `dat` file</b>|
+
+
 ## Software Requirements
 You can run HE_GUI from the command line using Python 3.7 plus all required libraries (see [environment.yml](https://github.com/WEHI-labatlab/HE_GUI/blob/main/environment.yml)).
 
