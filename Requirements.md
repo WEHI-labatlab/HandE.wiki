@@ -25,6 +25,13 @@ The user also needs a file which contains the login and password, as well as the
 |:--:|
 | <b>Example `dat` file</b>|
 
+You can find the back end URL when you login to MIBItracker, click your profile and click on about
+![Screen Shot 2022-11-04 at 10 49 53 am](https://user-images.githubusercontent.com/70961284/199858420-967ffa6b-a680-4748-a3e6-72a9313fff78.png)
+
+Then you should be able to find it under "MIBItracker API"
+
+![Screen Shot 2022-11-04 at 10 51 23 am](https://user-images.githubusercontent.com/70961284/199858480-481c3b27-083a-433b-9e84-0c654f2da223.png)
+
 
 ## Software Requirements
 You can run HE_GUI from the command line using Python 3.7 plus all required libraries (see [environment.yml](https://github.com/WEHI-labatlab/HE_GUI/blob/main/environment.yml)).
